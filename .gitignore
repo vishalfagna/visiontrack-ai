@@ -1,0 +1,16 @@
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pt
+*.db
+*.sqlite3
+processed_videos/
+dist/
+*.mp4
+*.avi
+*.mov

@@ -1,0 +1,95 @@
+cat > README.md <<'EOF'
+# VisionTrack AI
+
+An intelligent computer vision platform for real-time
+object detection, multi-object tracking, directional
+counting and video analytics.
+
+## Features
+
+- YOLO11-powered object detection
+- Detection across 80 COCO object categories
+- ByteTrack multi-object tracking
+- Unique tracking IDs
+- Real-time webcam detection
+- Bidirectional line-crossing counting
+- Image and video upload
+- Annotated video generation
+- Confidence score visualization
+- FPS and processing latency monitoring
+- CSV analytics export
+- Apple Silicon GPU acceleration
+- Responsive React dashboard
+- FastAPI REST API
+
+## Technology Stack
+
+- Python
+- YOLO11
+- PyTorch
+- OpenCV
+- ByteTrack
+- FastAPI
+- React.js
+- Vite
+- FFmpeg
+- NumPy
+
+## Architecture
+
+React Frontend
+    |
+FastAPI Backend
+    |
+YOLO11 Detection Engine
+    |
+ByteTrack Tracking Engine
+    |
+Object Counting and Analytics
+
+## Installation
+
+Clone the repository and enter the project directory.
+
+Create a Python virtual environment:
+
+    python3 -m venv venv
+    source venv/bin/activate
+    pip install -r requirements.txt
+
+Start the backend:
+
+    uvicorn main:app --reload
+
+Start the frontend in another terminal:
+
+    cd frontend
+    npm install
+    npm run dev
+
+Frontend: http://localhost:5173
+
+API Documentation: http://localhost:8000/docs
+
+## Applications
+
+- Traffic monitoring
+- Pedestrian counting
+- Retail analytics
+- Industrial monitoring
+- Computer vision research
+
+## Limitations
+
+Live webcam streaming currently uses the camera
+connected to the backend computer.
+
+Tracking IDs may change when objects are occluded
+or leave the camera frame.
+
+## Developer
+
+Vishal
+
+GitHub: https://github.com/vishalfagna
+EOF
